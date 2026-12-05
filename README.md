@@ -65,8 +65,8 @@ foco_atual: [arquitetura web, integrações, performance]
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-five-sepia-89.vercel.app/api?username=Arthurrosa1&show_icons=true&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats-five-sepia-89.vercel.app/api/top-langs/?username=Arthurrosa1&layout=compact&hide_border=true" />
+<img height="165" src="https://github-readme-stats-five-sepia-89.vercel.app/api?username=Arthurrosa1&show_icons=true&hide_border=true&count_private=true&v=2" />
+<img height="165" src="https://github-readme-stats-five-sepia-89.vercel.app/api/top-langs/?username=Arthurrosa1&layout=compact&hide_border=true&v=2" />
 
 </div>
 
